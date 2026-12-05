@@ -47,7 +47,7 @@
       "trust": "official",
       "url": "https://github.com/anthropics/skills",
       "verification": {
-        "at": "2026-12-04T05:31:55+00:00",
+        "at": "2026-12-05T13:42:27+00:00",
         "checks": [
           {
             "check": "files installed",
@@ -76,7 +76,7 @@
           },
           {
             "check": "source exists",
-            "detail": "https://github.com/anthropics/skills HEAD 6e83444fface",
+            "detail": "https://github.com/anthropics/skills HEAD c82f95bc9d46",
             "status": "PASS"
           },
           {
