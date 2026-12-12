@@ -47,7 +47,7 @@
       "trust": "official",
       "url": "https://github.com/anthropics/skills",
       "verification": {
-        "at": "2026-12-05T13:42:27+00:00",
+        "at": "2026-12-12T20:02:04+00:00",
         "checks": [
           {
             "check": "files installed",
